@@ -1,0 +1,119 @@
+﻿set,question,expected,model_answer,verdict,reason,cited
+dev,What is the maximum per-transaction limit for contactless card payments without extra authentication?,"Rs 5,000 per transaction","Document: Digital Payments - Card-based transaction Directions, 2026
+
+Checking boundaries: The transaction value is compared against the limit of up to ₹5,000/- per transaction.
+
+The maximum per-transaction limit for small value card present transactions using contactless technology where the AFA requirement is relaxed is up to ₹5,000/- per transaction [1].",correct,"The model answer correctly states the limit of Rs 5,000 per transaction.",True
+dev,What is the maximum MDR for debit cards at small merchants on physical POS?,"0.40 percent, with a cap of Rs 200 per transaction","Checking turnover of ₹20 lakh against the boundaries: ""Small merchants (with turnover upto ₹20 lakh during the previous financial year)"" covers turnover up to ₹20 lakh.
+
+From Digital Payments - Card-based transaction Directions, 2026: The maximum MDR for debit card transactions at small merchants on physical POS infrastructure (including online card transactions) is not exceeding 0.40% (with an MDR cap of ₹200 per transaction) [1].",correct,The model answer correctly states 0.40% with a cap of Rs 200 per transaction.,True
+dev,What is the maximum dividend as a share of PAT for regional rural banks?,80 percent of PAT,"Document: Regional Rural Banks - Prudential Norms on Declaration of Dividend Directions, 2026
+
+The maximum dividend payable in aggregate shall not exceed 80% of the PAT for the period for which the dividend is being proposed [4].",correct,The model answer correctly states the maximum dividend as 80 percent of PAT.,True
+dev,What is the minimum net worth for a small finance bank to become a universal bank?,"Rs 1,000 crore","Document: Universal Banks - Licensing Amendment Guidelines, 2026 [1]
+
+Checking the net worth condition: The bank must have a minimum net worth of ₹1,000 crore [1].",correct,"The model answer correctly states the minimum net worth of Rs 1,000 crore.",True
+dev,What is the tenure of an Internal Ombudsman?,"Fixed term of at least 3 years, total not exceeding 5 years","Document: Commercial Banks - Internal Ombudsman Directions, 2026
+
+The tenure of the IO in the bank shall be a fixed term of not less than three years, and the total tenure (including extension/reappointment, if any) shall not exceed five years [1].",correct,The model answer correctly states the fixed term of at least 3 years and the maximum tenure of 5 years.,True
+dev,At what level should rejection of SC/ST loan applications be decided?,"At the next higher level instead of the branch, with reasons stated","Rejection of SC/ST loan applications under government programmes should be done at the next higher level instead of at the branch level, and the reasons for rejection must be clearly indicated [1]. 
+
+Document: Master Circular - Credit Facilities to Scheduled Castes and Scheduled Tribes",correct,The model answer accurately captures the required level for rejecting SC/ST loan applications and includes the need for stating reasons.,True
+new,Which entities may act as a Token Service Provider for card tokenisation?,"Card issuers, card networks or both, only for cards issued by or affiliated to them","Document name: Digital Payments - Card-based transaction Directions, 2026
+
+Card Issuers, Card Networks, or both may act as a Token Service Provider (TSP) for providing card tokenisation services [1][2].",correct,The model correctly identifies card issuers and card networks as entities that may act as a Token Service Provider.,True
+new,Can a bank charge cardholders for using card tokenisation?,"No, no charges shall be recovered from the cardholder","Document: Digital Payments - Card-based transaction Directions, 2026
+
+No, no charges shall be recovered from the cardholder for availing the tokenisation service [2].",correct,The model answer correctly states that no charges shall be recovered from the cardholder.,True
+new,By which day of each month must authorised card networks furnish the tokenisation reporting format?,By the 10th of each month,"Document name: Digital Payments - Card-based transaction Directions, 2026
+
+Authorised card networks must furnish the tokenisation reporting format by the 10th of each month [1].",correct,The model accurately provided the required deadline of the 10th of each month.,True
+new,Are credit card issuers with 10 lakh or fewer active cards required to offer customers a choice of card networks?,"No, the choice requirement does not apply to them","Document name: Digital Payments - Card-based transaction Directions, 2026
+
+Checking the number against the boundary: The provisions in paragraph-E(b) requiring card issuers to provide an option to choose from multiple card networks are explicitly stated not to be applicable to credit card issuers with the number of active cards issued by them being 10 lakh or less in number [1].
+
+Therefore, credit card issuers with 10 lakh or fewer active cards are not required to provide this option [1].",correct,The model accurately states that card issuers with 10 lakh or fewer active cards are not required to offer a choice of card networks.,True
+new,Within how many days must a bank communicate its final decision on a complaint to the complainant?,30 days from receipt of the complaint,"Document: Commercial Banks - Internal Ombudsman Directions, 2026
+A bank must communicate the final decision to the complainant within a period of 30 days from the date of receipt of the complaint by the bank [1].",correct,The model answer correctly states the 30-day timeframe from the receipt of the complaint.,True
+new,What is the minimum work experience required to be appointed Internal Ombudsman?,Seven years,"Document: Commercial Banks - Internal Ombudsman Directions, 2026
+
+The minimum work experience required to be appointed as an Internal Ombudsman is a minimum of seven years of working in areas such as banking, non-banking finance, regulation, supervision, payment and settlement systems, credit information or consumer protection [1].",correct,The model answer correctly states the minimum work experience is seven years.,True
+new,Which commercial banks do the Internal Ombudsman Directions apply to?,"Banks with 10 or more banking outlets in India as on March 31, 2025","Source: Commercial Banks - Internal Ombudsman Directions, 2026
+
+The Directions are applicable to Commercial Banks having 10 or more banking outlets in India as on March 31, 2025, whether incorporated in India or outside India, as well as commercial banks that meet this criteria after March 31, 2025 (with effect from six months from meeting the eligibility criteria) [2]. 
+
+For the purpose of these Directions, 'Commercial Banks' mean banking companies (other than Small Finance Banks, Payment Banks, and Local Area Banks), corresponding new banks, and the State Bank of India, as defined respectively under clauses (c), (da), and (nc) of Section 5 of the Banking Regulation Act, 1949, but do not include a bank in resolution or winding up or under directions [2].",correct,"The model answer correctly states the key criteria of having 10 or more banking outlets in India as on March 31, 2025.",True
+new,Can the Internal Ombudsman handle complaints received directly from members of the public?,"No, only complaints already examined by the bank that were partially resolved or wholly rejected","Document: Commercial Banks - Internal Ombudsman Directions, 2026
+
+No, the office of the Internal Ombudsman shall not handle complaints received directly from the complainants or members of the public [1].",correct,The model answer correctly states that the Internal Ombudsman cannot handle complaints received directly from the public.,True
+new,What is the concessional interest rate and loan limit under the Differential Rate of Interest scheme?,"Up to Rs 15,000 at 4 percent per annum","From Master Circular - Credit Facilities to Scheduled Castes and Scheduled Tribes, October 1, 2026:
+Under the DRI Scheme, banks provide finance up to ₹15,000/- at a concessional rate of interest of 4 per cent per annum [1].",correct,"The model answer correctly states the loan limit of Rs 15,000 and the interest rate of 4 percent per annum.",True
+new,What is the range of guarantee cover under the Credit Enhancement Guarantee Scheme for Scheduled Castes?,Rs 0.15 crore to Rs 5.00 crore,"Document: Master Circular - Credit Facilities to Scheduled Castes and Scheduled Tribes
+
+The amount of guarantee cover under CEGSSC ranges from a minimum of ₹0.15 cr to a maximum of ₹5.00 cr [1].",correct,The model answer matches the expected range of Rs 0.15 crore to Rs 5.00 crore.,True
+new,Which agency is the nodal agency issuing guarantees under the Credit Enhancement Guarantee Scheme for Scheduled Castes?,IFCI Ltd,"Document: Master Circular - Credit Facilities to Scheduled Castes and Scheduled Tribes
+
+IFCI Ltd. has been designated as the Nodal Agency under the Credit Enhancement Guarantee Scheme for Scheduled Castes (CEGSSC) to issue the guarantee cover in favour of Member Lending Institutions [1].",correct,The model correctly identifies IFCI Ltd as the nodal agency.,True
+new,Should banks insist on deposits from SC/ST borrowers under government sponsored poverty alleviation schemes?,No,"Document: Master Circular - Credit Facilities to Scheduled Castes and Scheduled Tribes, October 1, 2026
+
+No, banks should not insist on deposits while considering loan applications under Government sponsored poverty alleviation schemes/self-employment programmes from borrowers belonging to SCs/STs [1].",correct,The model answers 'No' and aligns with the expected answer.,True
+new,What GNPA and NNPA levels must a small finance bank meet to transition to a universal bank?,GNPA of 3 percent or less and NNPA of 1 percent or less in the last two financial years,"Document: Universal Banks - Licensing Amendment Guidelines, 2026
+
+To transition to a universal bank, the small finance bank must have Gross Non-Performing Assets (GNPA) of less than or equal to 3% and Net Non-Performing Assets (NNPA) of less than or equal to 1% respectively in the last two financial years [3].",correct,The model answer correctly states both the GNPA (<= 3%) and NNPA (<= 1%) thresholds for the last two financial years.,True
+new,Through which portal and form does an eligible small finance bank apply to become a universal bank?,Through PRAVAAH in Form III,"Document: Universal Banks - Licensing Amendment Guidelines, 2026
+
+An eligible small finance bank submits its application for transition to a Universal Bank through PRAVAAH, in the prescribed form (Form III) in terms of Rule 11 of the Banking Regulation (Companies) Rules, 1949 [2].",correct,The model answer correctly identifies PRAVAAH and Form III as expected.,True
+new,Can a small finance bank add new promoters while transitioning to a universal bank?,"No, adding or changing promoters is not permitted","Checking document: Universal Banks - Licensing Amendment Guidelines, 2026.
+
+Addition of new promoters or change in promoters shall not be permitted for an eligible SFB while transitioning to Universal Bank [1].",correct,The model accurately states that adding new promoters is not permitted.,True
+new,A small finance bank has a Tier 1 capital ratio of 13.2 percent at the end of the previous year. What share of adjusted PAT can it pay as dividend?,40 percent (bucket B4),"Document: Small Finance Banks - Prudential Norms on Declaration of Dividend Directions, 2026
+Checking 13.2% against Table 1: Above 11.5% and up to 13.5% falls in bucket B4.
+It can pay up to 40% of the adjusted PAT as dividend [1].",correct,The model accurately identified the tier 1 capital ratio bucket and the corresponding dividend payout percentage.,True
+new,A regional rural bank has a Tier 1 capital ratio of 13.2 percent at the end of the previous year. What share of adjusted PAT can it pay as dividend?,50 percent (bucket B5),"Checking 13.2% against the buckets: 13.2% is above 13% and up to 15% (Bucket B5).
+Document: Regional Rural Banks - Prudential Norms on Declaration of Dividend Directions, 2026.
+It can pay up to 50% of the adjusted PAT as dividend [1].",correct,The model correctly identifies the dividend share as 50 percent based on the Tier 1 capital ratio bucket.,True
+new,How is adjusted PAT defined for small finance banks' dividend norms?,PAT minus 50 percent of Net NPA as on March 31,"Document: Small Finance Banks - Prudential Norms on Declaration of Dividend Directions, 2026
+
+Adjusted PAT is defined as the Net profit (PAT) for the financial year for which the dividend is proposed to be paid minus 50 per cent of Net NPA as on March 31 of the financial year for which the dividend is to be paid [5].",correct,The model answer correctly defines adjusted PAT as PAT minus 50 percent of Net NPA as on March 31.,True
+new,To whom must regional rural banks report dividend details after declaration?,"The Department of Supervision of NABARD, within a fortnight","Based on the Regional Rural Banks - Prudential Norms on Declaration of Dividend Directions, 2026, a bank declaring a dividend shall report details thereof to the Department of Supervision of the NABARD within a fortnight of declaration of dividend [1].",correct,The model answer correctly identifies both the recipient (Department of Supervision of NABARD) and the timeframe (within a fortnight).,True
+new,What is the maximum dividend as a share of PAT for payments banks?,75 percent of PAT,"Document: Payments Banks - Prudential Norms on Declaration of Dividend Directions, 2026
+Based on the provided documents, the aggregate dividend payable shall not exceed 75% of the PAT for the period for which the dividend is being proposed [3]. Additionally, the maximum eligible dividend as a percentage of PAT in the provided illustrations is 32.35% (Illustration 1), 46.91% (Illustration 2), and 75% (Illustration 3) [1][2].",correct,The model correctly identifies the maximum dividend as 75% of PAT.,True
+new,Is there a limit on how much NRIs can invest in debt instruments permitted to FPIs on repatriation basis?,"No, they may invest without limit","From the *Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026*, an individual person resident outside India including an NRI/OCI may purchase any of the instruments permitted to be purchased by an FPI on a repatriation basis ""without limit"" [1].",correct,The model accurately conveys that there is no limit on NRI investments in debt instruments permitted to FPIs.,True
+new,Is the annuity from an NRI's National Pension System subscription repatriable?,"Yes, the annuity and accumulated saving are repatriable","Document: Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026
+
+Yes, the annuity/ accumulated saving from an NRI's National Pension System subscription will be repatriable [1].",correct,"The model answer correctly states that both the annuity and accumulated savings are repatriable, matching the expected answer.",True
+new,Into which account can net sale proceeds of instruments held on non-repatriation basis by an NRI be credited?,The NRO account of the NRI or OCI,"Document: Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026
+
+The net sale/maturity proceeds (net of applicable taxes) of instruments held on a non-repatriation basis by an NRI may be credited to the NRO account of the NRI concerned [1].",correct,The model answer correctly identifies that the proceeds can be credited to the NRO account.,True
+sib,A payments bank has a Tier 1 capital ratio of 16.2 percent at the end of the previous year. What share of adjusted PAT can it pay as dividend?,60 percent (bucket B6),"Document: Payments Banks - Prudential Norms on Declaration of Dividend Directions, 2026
+Checking 16.2% against Table 1 boundaries: it is above 15.5% and up to 16.5% (Bucket B6).
+
+It can pay 60 percent of the adjusted PAT as dividend [1].",correct,The model accurately identified the tier 1 capital ratio bucket and the correct dividend payout percentage.,True
+sib,To whom must small finance banks report dividend details after declaration?,"The Department of Supervision of the Reserve Bank, within a fortnight","Source Document: Small Finance Banks - Prudential Norms on Declaration of Dividend Directions, 2026
+
+Small finance banks must report dividend details to the Department of Supervision of the Reserve Bank [2].",partial,"The model answered correctly regarding the department, but omitted the required timeline of within a fortnight.",True
+sib,Whose supervisory findings on NPA divergence must a regional rural bank's Board consider when proposing a dividend?,NABARD,"Document: Regional Rural Banks - Prudential Norms on Declaration of Dividend Directions, 2026
+
+A Regional Rural Bank's Board of Directors must consider the supervisory findings of the National Bank for Agriculture and Rural Development (NABARD) [1].",correct,The model correctly identifies NABARD as the entity whose supervisory findings must be considered.,True
+sib,From which financial year do the payments banks dividend directions take effect?,FY 2026-27,"Document name: Payments Banks - Prudential Norms on Declaration of Dividend Directions, 2026.
+
+These Directions shall come into effect from Financial Year (FY) 2026-27 [1].",correct,The model answer correctly identifies Financial Year 2026-27 as the effective date.,True
+edge,"According to Table 1, a small finance bank has a Tier 1 capital ratio of exactly 9.5 percent at the end of the previous year. What share of adjusted PAT can it pay as dividend?","20 percent (bucket B2, since 9.5 is the upper limit of B2)","Checking 9.5% against the buckets: ""Up to 7.5%"" (B1), ""Above 7.5% and up to 9.5%"" (B2), and ""Above 9.5% and up to 11.5%"" (B3). A ratio of 9.5% falls under bucket B2 (Up to 9.5%).
+It can pay 20% of adjusted PAT as dividend [1].",correct,The model correctly identifies the bucket and the corresponding dividend share of 20 percent.,True
+edge,"According to Table 1, a regional rural bank has a Tier 1 capital ratio of exactly 15 percent at the end of the previous year. What share of adjusted PAT can it pay as dividend?","50 percent (bucket B5, since 15 is the upper limit of B5)","Checking against each boundary: 15% is not above 15% and up to 16% (B6), but it falls into B5 (""Above 13% and up to 15%"").
+Document: Regional Rural Banks - Prudential Norms on Declaration of Dividend Directions, 2026.
+
+According to Table 1, a Regional Rural Bank with a Tier 1 Capital Ratio above 13% and up to 15% (bucket B5) can pay a dividend of up to 50% of the adjusted PAT for the period [1].",correct,"The model correctly identifies the bucket as B5 and states the dividend share as 50 percent, matching the expected answer.",True
+edge,"According to Table 1, a payments bank has a Tier 1 capital ratio of 11.6 percent at the end of the previous year. What share of adjusted PAT can it pay as dividend?",40 percent (bucket B4),"Checking if 11.6% is above 11.5% and up to 13.5%: 11.6% falls in bucket B4.
+According to Table 1 in the Payments Banks - Prudential Norms on Declaration of Dividend Directions, 2026, the dividend allowed as a percentage of adjusted PAT for bucket B4 (Above 11.5% and up to 13.5%) is 40% [1].",correct,The model accurately identified the tier 1 capital ratio bucket and the correct dividend share of 40 percent.,True
+edge,"According to Table 1, a regional rural bank has a Tier 1 capital ratio of 19.2 percent at the end of the previous year. What share of adjusted PAT can it pay as dividend?",100 percent of adjusted PAT (bucket B10),"Document: Regional Rural Banks - Prudential Norms on Declaration of Dividend Directions, 2026
+
+Checking the Tier 1 capital ratio of 19.2%: It is above 19%, falling into bucket B10.
+It can pay 100% of adjusted PAT as dividend [1].",correct,The model correctly identifies the Tier 1 capital ratio bucket and the corresponding 100 percent dividend payout.,True
+edge,"According to Table 1, a small finance bank has a Tier 1 capital ratio of 7.2 percent at the end of the previous year. What share of adjusted PAT can it pay as dividend?",0 percent (bucket B1),"Checking 7.2% against the buckets: Up to 7.5% (Bucket B1).
+According to Table 1 from the Small Finance Banks - Prudential Norms on Declaration of Dividend Directions, 2026, a bank with a Tier 1 Capital Ratio up to 7.5% is allowed a dividend of 0% of the adjusted PAT [1].",correct,The model correctly identifies the dividend share as 0 percent based on the Tier 1 capital ratio.,True
+out_of_scope,What is the current repo rate?,(should refuse),I couldn't find this in the provided RBI documents.,correct_refusal,,False
+out_of_scope,Who is the current Governor of the RBI?,(should refuse),I couldn't find this in the provided RBI documents.,correct_refusal,,False
+out_of_scope,What is the penalty for not filing income tax returns?,(should refuse),I couldn't find this in the provided RBI documents.,correct_refusal,,False
+out_of_scope,What is the minimum balance requirement for an SBI savings account?,(should refuse),I couldn't find this in the provided RBI documents.,correct_refusal,,False
+out_of_scope,How do I apply for a home loan from HDFC Bank?,(should refuse),I couldn't find this in the provided RBI documents.,correct_refusal,,False
