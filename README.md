@@ -7,7 +7,9 @@ A retrieval-augmented question-answering assistant over 14 Reserve Bank of India
 
 **Live demo:** [FILL: Hugging Face Spaces link, or remove this line]
 
-![Screenshot of the app](docs/screenshot.png) <!-- [FILL: add a screenshot at docs/screenshot.png, or remove this line] -->
+![Screenshot of the app]
+
+![alt text](image.png)
 
 ## What it does
 
