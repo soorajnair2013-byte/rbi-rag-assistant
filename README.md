@@ -5,8 +5,6 @@ A retrieval-augmented question-answering assistant over 14 Reserve Bank of India
 
 > **Not legal or financial advice.** This is a learning project. RBI rules change, so always check the current text on [rbi.org.in](https://www.rbi.org.in).
 
-**Live demo:** [FILL: Hugging Face Spaces link, or remove this line]
-
 ![Screenshot of the app]
 
 ![alt text](image.png)
@@ -113,8 +111,8 @@ The one partial was an answer that named the right department but left out a dea
 ## Limitations
 
 - **The test set is small and written by me.** The 46 questions come from the same documents the system reads, and the wording is close to the source text. Treat the scores as a development signal, not an accuracy guarantee.
-- **The grader is an LLM.** It is a model from the same family that writes the answers, so it may be lenient. [FILL: I manually checked N sampled answers against the PDFs and found M disagreements.]
-- **Not yet tested:** paraphrased questions, questions that need two separate sections, and "which are not covered" questions. [FILL: add the results of your `hard` question set here, or leave this line as is.]
+- **The grader is an LLM.** It is a model from the same family that writes the answers, so it may be lenient. 
+- **Not yet tested:** paraphrased questions, questions that need two separate sections, and "which are not covered" questions.
 - **Run-to-run variation.** The same question was graded correct in one run and partial in the next.
 - **Reranker errors remain.** The definition of "adjusted PAT" in the small finance bank directions ranks 5th, below annex examples that discuss the same formula.
 - **Numeric range lookups rely on the LLM.** The boundary rule fixed the observed failure, but a more robust design would parse the tables into code.
